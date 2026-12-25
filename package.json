@@ -4,7 +4,7 @@
   "description": "Bend 2.0 language support powered by the real Bend checker: exact diagnostics, law/proof workflow states. LSP server + syntax.",
   "version": "2.3.1",
   "publisher": "jk2500",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "icon": "icon.png",
   "engines": {
     "vscode": "^1.60.0"
